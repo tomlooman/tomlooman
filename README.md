@@ -8,8 +8,8 @@ You can find all my Unreal Engine articles and tutorials over at **[tomlooman.co
 
 [Read the Documentation](https://tomlooman.com/unreal-engine-sample-game-action-roguelike/)
 
-Fully featured sample game in C++. Combines a wide range of game features including game AI and multiplayer, custom ability system and many more little gems to build better Unreal Engine 5 games.
+A fully featured Unreal Engine 5 C++ sample game featuring a custom gameplay ability system, multiplayer networking, Enemy AI, data-oriented gameplay, actor pooling and other performance optimization techniques.
 
 This project is part of the **[Professional Game Development in C++ and Unreal Engine 5](https://tomlooman.com/courses/unrealengine-cpp/)** Course where we build this project step-by-step.
 
-[![Combat Example Still](https://tomlooman.com/assets/images/CourseCPP_HeroBanner_2.jpg)](https://github.com/tomlooman/ActionRoguelike)
+[![Combat Example Still](https://tomlooman.com/assets/images/CourseCPP_HeroBanner_2.jpg)](https://tomlooman.com/unreal-engine-sample-game-action-roguelike/)
